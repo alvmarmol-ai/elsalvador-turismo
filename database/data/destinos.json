@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "titulo": "El Boquerón",
+    "departamento": "San Salvador",
+    "categoria": "Naturaleza",
+    "precio": 2.00,
+    "descripcion": "Hermoso cráter ubicado en el volcán de San Salvador con clima fresco y senderos."
+  },
+  {
+    "id": 2,
+    "titulo": "Playa El Tunco",
+    "departamento": "La Libertad",
+    "categoria": "Playa",
+    "precio": 0.00,
+    "descripcion": "Famosa playa ideal para el surf, con vida nocturna y variada gastronomía."
+  },
+  {
+    "id": 3,
+    "titulo": "Ruta de las Flores",
+    "departamento": "Ahuachapán",
+    "categoria": "Pueblos Vivos",
+    "precio": 5.00,
+    "descripcion": "Recorrido por pintorescos pueblos, artesanías y clima fresco de montaña."
+  }
+]
